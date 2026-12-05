@@ -16,8 +16,6 @@
 
 - 👥 **6** followers · **8** following
 
-*Small, useful work over vague claims.*
-
 ## Case studies
 
 <table>
