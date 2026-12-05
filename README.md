@@ -6,7 +6,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=stokonn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93547567%3Fu%3Db77376eb767d06f7aa6e3bc8fad44a5e5aa56934%26v%3D4" alt="stokonn hero visual" />
 </p>
 
-<p><b>Freelance developer</b></p>
+<p><b>IT Student&vibecoder</b></p>
 
 </div>
 
