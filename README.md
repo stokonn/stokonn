@@ -14,7 +14,7 @@
 
 > Building useful things and learning in public.
 
-- 👥 **6** followers · **8** following
+- 👥 **6** followers · **9** following
 
 ## Case studies
 
